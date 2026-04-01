@@ -1,6 +1,6 @@
 # Lib to Shikimori
 
-Экспорт тайтлов из MangaLib и AnimeLib в формат Shikimori.
+Экспорт тайтлов из MangaLib и AnimeLib в JSON-формат Shikimori
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
