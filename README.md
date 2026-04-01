@@ -1,12 +1,12 @@
 # Lib to Shikimori
 
-Экспорт закладок из MangaLib и AnimeLib в формат Shikimori.
+Экспорт тайтлов из MangaLib и AnimeLib в формат Shikimori.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 📖 Описание
 
-Скрипты автоматически собирают ваши закладки с MangaLib или AnimeLib и конвертируют их в формат, готовый для импорта на Shikimori.
+Скрипты автоматически собирают ваши тайтлы с MangaLib или AnimeLib и конвертируют их в формат, готовый для импорта на Shikimori.
 
 ### Поддерживаемые сайты
 - [MangaLib](https://mangalib.org) — манга
@@ -16,7 +16,7 @@
 
 ### Для MangaLib
 
-1. Откройте страницу с закладками:
+1. Откройте страницу с тайтлами:
    ```
    https://mangalib.me/ru/user/ВАШ_ID/bookmarks
    ```
@@ -38,7 +38,7 @@
 
 ### Для AnimeLib
 
-1. Откройте страницу с закладками:
+1. Откройте страницу с тайтлами:
    ```
    https://animelib.org/ru/user/ВАШ_ID/bookmarks
    ```
@@ -113,7 +113,7 @@
 
 - Браузер: Chrome, Firefox, Edge, Safari (последние версии)
 - Аккаунт на MangaLib или AnimeLib
-- Страница закладок открыта
+- Страница тайтлов открыта
 
 ## ❗ Важные замечания
 
