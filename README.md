@@ -23,8 +23,10 @@
    
    Или
    
+   ```
    https://mangalib.org/ru/user/ВАШ_ID/bookmarks
-
+   ```
+   
 2. Нажмите `F12` → вкладка **Console**
 
 3. Вставьте и выполните:
